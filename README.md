@@ -1,1 +1,1 @@
-#algo stratergies mini project
+Algo stratergies mini project
